@@ -1,0 +1,10 @@
+<div class="big-card__container">
+  <div class="big-card__photo">
+    <img [src]="photoCover" [alt]="cardTitle">
+    <span class="big-card__category">{{ cardCategory }}</span>
+  </div>
+  <div class="big-card__content">
+    <h2><a [routerLink]="['content', id]">{{ cardTitle }}</a></h2>
+    <p>{{ cardDescription }}</p>
+  </div>
+</div>

@@ -1,0 +1,9 @@
+<div class="small-card__container">
+  <div class="small-card__photo">
+    <img [src]="photoCover" [alt]="cardTitle">
+    <span class="small-card__category">{{ cardCategory }}</span>
+  </div>
+  <div class="small-card__content">
+    <h3><a [routerLink]="['content', id]">{{ cardTitle }}</a></h3>
+  </div>
+</div>
